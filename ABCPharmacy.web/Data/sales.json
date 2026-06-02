@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "Id": 1,
+    "MedicineId": 1,
+    "MedicineName": "g",
+    "QuantitySold": 1,
+    "UnitPrice": 1,
+    "TotalAmount": 1,
+    "SaleDate": "2026-06-02T11:57:41.8386286+00:00"
+  }
+]
