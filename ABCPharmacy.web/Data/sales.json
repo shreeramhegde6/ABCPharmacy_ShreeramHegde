@@ -7,5 +7,14 @@
     "UnitPrice": 1,
     "TotalAmount": 1,
     "SaleDate": "2026-06-02T11:57:41.8386286+00:00"
+  },
+  {
+    "Id": 2,
+    "MedicineId": 2,
+    "MedicineName": "Win",
+    "QuantitySold": 1,
+    "UnitPrice": 200,
+    "TotalAmount": 200,
+    "SaleDate": "2026-06-02T12:01:34.609446+00:00"
   }
 ]
